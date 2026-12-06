@@ -28,6 +28,15 @@ Fall Term 2026
 
 <!-- Add original system recovery documentation and background. -->
 
+[CentOS Troubleshooting and Recovery — Original Documentation](./Document%201%20-%20CentOS%20Troubleshooting%20and%20Recovery.docx)
+
+[Ubuntu Troubleshooting and Recovery — Original Documentation](./Document%202%20-%20Ubuntu%20Troubleshooting%20and%20Recovery.docx)
+
+[Troubleshooting Automation and Cron — Original Documentation](./Document%203%20-%20Troubleshooting%20Automation%20and%20Cron.docx)
+
+[Emergency Mode Recovery Guide — Compact Version](./Document%204%20-%20Emergency%20Mode%20Recovery%20Guide%20-%20Compact.docx)
+
+
 ---
 
 ## 02 / LAB ENVIRONMENT
