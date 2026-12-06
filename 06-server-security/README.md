@@ -28,6 +28,13 @@ Fall Term 2026
 
 <!-- Add the original Server Security Parts 1 and 2 laboratory overview. -->
 
+[AI Script Evaluation and Research — Original Documentation](./Week%208%20-%20AI%20Script%20Evaluation%20and%20Research.docx)
+
+[CentOS Security Script Testing — Original Documentation](./Week%208%20-%20CentOS%20Security%20Script%20Testing.docx)
+
+[Ubuntu Security Script Testing — Original Documentation](./Week%208%20-%20Ubuntu%20Security%20Script%20Testing.docx)
+
+
 ---
 
 ## 02 / LAB ENVIRONMENT
