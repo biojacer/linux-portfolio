@@ -25,6 +25,9 @@ Fall Term 2026
 ## 01 / LAB OVERVIEW
 
 <!-- Add the original networking laboratory overview. -->
+[Networking Lab — Original Documentation](./Week%205%20-%20Networking%20-%20Ruddy%20Tavarez.docx)
+
+[Networking Lab — Research Explanation](./Week%205%20-%20Networking%20-%20Ruddy%20Tavarez%20-%20Research%20Explanation.docx)
 
 ---
 
