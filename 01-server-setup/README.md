@@ -24,6 +24,7 @@ Fall Term 2026
 ## 01 / LAB OVERVIEW
 
 <!-- Add the original Server Setup laboratory overview. -->
+[Server Setup Lab — Original Documentation](./Server%20Setup%20Lab.docx)
 
 ---
 
