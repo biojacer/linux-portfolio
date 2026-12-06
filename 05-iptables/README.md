@@ -28,6 +28,18 @@ Fall Term 2026
 
 <!-- Add the original IPTables laboratory overview. -->
 
+[iptables Configuration and Change Log — Original Documentation](./Week%206%20-%20iptables%20Configuration%20and%20Change%20Log.docx)
+
+[Firewall Commands Explanations and Testing — Original Documentation](./Week%206%20-%20Firewall%20Commands%20Explanations%20and%20Testing.docx)
+
+[DDoS Protection and Testing — Original Documentation](./Week%206%20-%20DDoS%20Protection%20and%20Testing.docx)
+
+[Tshark Firewall Testing Evidence](./Week%206%20-%20Tshark%20Firewall%20Testing%20Evidence.docx)
+
+[Wireshark and tshark Firewall Testing Evidence Full](./Week%206%20-%20Wireshark%20and%20tshark%20Firewall%20Testing%20Evidence%20Full.docx)
+
+
+
 ---
 
 ## 02 / LAB ENVIRONMENT
