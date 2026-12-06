@@ -27,6 +27,7 @@ Fall Term 2026
 ## 01 / LAB OVERVIEW
 
 <!-- Add the original Week 11 & 12 Containers laboratory introduction. -->
+[Containers Lab — Original Documentation](./Week%2011%20%26%2012%20-%20Containers%20-%20Ruddy%20Tavarez.docx)
 
 ---
 
