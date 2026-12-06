@@ -25,6 +25,7 @@ Fall Term 2026
 ## 01 / LAB OVERVIEW
 
 <!-- Add the original Bash scripting laboratory overview. -->
+[AWK Lab — Original Documentation](./Week%203%20-%20AwkLab%20-%20Ruddy%20Tavarez.docx)
 
 ---
 
