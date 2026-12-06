@@ -28,6 +28,8 @@ Fall Term 2026
 
 <!-- Add the original Week 10 Ansible laboratory overview. -->
 
+[Installs, Updates, and Documentation Lab — Original Documentation](./Installs%2C%20Updates%2C%20and%20Documentation%20LAB.docx)
+
 ---
 
 ## 02 / LAB ENVIRONMENT
