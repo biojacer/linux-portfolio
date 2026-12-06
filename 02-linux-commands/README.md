@@ -24,7 +24,10 @@ Fall Term 2026
 ## 01 / LAB OVERVIEW
 
 <!-- Add the original laboratory overview. -->
+
 [GREP Lab — Original Documentation](./Grep%20Lab%20-%20Ruddy%20Tavarez.docx)
+
+[SED Lab — Original Documentation](./Week%203%20-%20SepLab%20-%20Ruddy%20Tavarez.docx)
 
 ---
 
