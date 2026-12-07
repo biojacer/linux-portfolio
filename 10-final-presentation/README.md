@@ -142,15 +142,30 @@ Finally, I would like to thank my professor for everything I learned throughout 
 
 ### Technical Skills
 
-<!-- Add the technical skills you developed throughout the semester. -->
+- Linux server installation and administration on CentOS and Ubuntu.
+- Linux command-line administration and Bash scripting.
+- Network configuration, troubleshooting, and traffic analysis.
+- IPTables, firewall configuration, and DDoS protection.
+- Security auditing, SSH hardening, and server health monitoring.
+- System recovery, VirtualBox snapshots, and cron automation.
+- Ansible configuration management and infrastructure as code.
+- Docker, Kubernetes, and Minikube.
+- Splunk eLearning and data analysis.
+- GitHub and technical documentation.
 
 ### Troubleshooting Experience
 
-<!-- Add your original observations about troubleshooting and problem-solving. -->
+Throughout this semester, I encountered different technical challenges involving network configurations, Bash scripts, firewall rules, Linux boot failures, SSH authentication, and virtual machine resource limitations.
+
+These experiences helped me become more confident when identifying problems, reviewing system configurations, testing possible solutions, and verifying the results before moving forward.
 
 ### Future Learning Objectives
 
-<!-- Add your personal professional and technical learning objectives. -->
+- Continue developing my Linux administration skills.
+- Expand my knowledge of cybersecurity and vulnerability assessment.
+- Explore more advanced firewall configurations and DDoS protection techniques.
+- Continue practicing Bash scripting and infrastructure automation.
+- Gain more practical experience with Linux server security.
 
 ---
 
