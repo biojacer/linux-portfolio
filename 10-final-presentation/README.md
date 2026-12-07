@@ -182,7 +182,13 @@ These experiences helped me become more confident when identifying problems, rev
 
 ## 09 / ACKNOWLEDGMENTS
 
-<!-- Add your personal acknowledgment of the course and instructor. -->
+I would like to thank my professor *Adrianna Holden Gouveia* for the knowledge, guidance, and practical learning opportunities provided throughout this semester.
+
+This course went beyond basic Linux administration and challenged me to develop my technical skills, solve real problems, and become more confident working with Linux environments.
+
+I truly enjoyed this learning experience, especially the hands-on labs involving server security, networking, and firewall protection.
+
+Thank you for everything I learned throughout this amazing course.
 
 ---
 
