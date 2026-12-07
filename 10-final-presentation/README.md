@@ -26,8 +26,11 @@ Fall Term 2026
 </div>
 
 ## 01 / PRESENTATION OVERVIEW
+This portfolio presents my technical accomplishments and academic progress throughout the Fall 2026 CIS-245 Linux Administration course.
 
-<!-- Add your original final portfolio introduction. -->
+It documents my hands-on experience with CentOS and Ubuntu, Linux networking, Bash scripting, firewall configuration, server security, system recovery, Ansible, Docker, Kubernetes, and Splunk.
+
+My final portfolio includes coursework documentation, technical command examples, weekly accomplishments, challenges, and supporting presentation materials.
 
 ---
 
