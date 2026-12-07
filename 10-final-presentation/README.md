@@ -61,11 +61,14 @@ Fall Term 2026
 
 ---
 
-## 04 / FINAL POWERPOINT PRESENTATION
+## 04 / FINAL PORTFOLIO & PRESENTATION
 
 ### Linux Administration — Final Portfolio
 
-<!-- Add the completed PowerPoint presentation and file link. -->
+| Document | Description |
+| :--- | :--- |
+| [Final Portfolio (Word)](./CIS245_Ruddy_Tavarez_Final_Portfolio_Updated.docx) | Official final portfolio and coursework documentation |
+| [Final Presentation (PowerPoint)](./My_CIS245_Final_Portfolio_Presentation%20-%20v2.pptx) | Supporting slides for my final video presentation |
 
 ### Presentation Topics
 
