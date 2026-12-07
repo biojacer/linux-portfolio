@@ -98,23 +98,43 @@ My final portfolio includes coursework documentation, technical command examples
 
 ### 01. What was your biggest challenge?
 
-<!-- Add your original response. -->
+Well, one of the hardest parts of this semester was completing the Server Security Part 1 and Part 2 labs. Why? Because after running some of the scripts, I encountered unexpected problems with the commands and configurations on my virtual machines. I was expecting everything to work more smoothly, but that was not always the case.
+
+For example, I experienced boot problems that required me to spend several hours troubleshooting and working with Linux recovery tools. The reality is that it was frustrating, and I felt overwhelmed by the pressure of the deadline. However, I eventually resolved the problems and learned a lot about the Linux boot process, troubleshooting, and system recovery.
 
 ### 02. What moment were you most proud of?
 
-<!-- Add your original response. -->
+One of my favorite moments was testing DDoS protection during the IPTables lab. I really love this topic, and I felt happy because, after configuring the firewall rules, I was able to test the protection against my own server in a controlled environment.
+
+For this particular scenario, I used a combination of TShark and Wireshark to capture and analyze network traffic. I was excited to see how the firewall responded to different connections, ports, protocols, and traffic conditions.
+
+As a result, I feel more confident in my technical abilities, and I can say that this lab helped me better understand the importance of firewall protection in a Linux environment.
 
 ### 03. What would you do differently if you could do it all over again?
 
-<!-- Add your original response. -->
+If I had a second opportunity to complete these labs, I would definitely perform more tests, explore different approaches, and experiment with additional configurations.
+
+For example, I would spend more time testing DDoS protection and experimenting with different firewall rules. I would also explore additional AI tools to assist with security assessments and identify potential vulnerabilities within my own authorized lab environment.
+
+I believe that experimenting with different scenarios would help me develop a deeper understanding of Linux security and become better at troubleshooting unexpected problems.
 
 ### 04. What is one thing from this term you could see yourself using in a real job?
 
-<!-- Add your original response. -->
+One of the things I could definitely see myself using in a real job is Linux server security and firewall administration.
+
+Throughout this semester, I learned how to configure firewall rules, analyze network traffic, perform security audits, harden SSH configurations, and monitor server health. These are practical skills that I could apply in a professional IT environment.
+
+Personally, I would love to have the opportunity to use these skills to protect servers, identify potential security issues, and troubleshoot network problems. This is an area that really caught my attention, and I would like to continue developing my knowledge of Linux administration and cybersecurity.
 
 ### 05. Did you improve the things you set out to improve since the midterm?
 
-<!-- Add your original response. -->
+Of course! I feel much more confident now than I did at the beginning of the semester. At times, I felt like I was taking a course to prepare for a Linux Administrator certification because this course went beyond basic Linux concepts.
+
+I can confidently say that I made significant progress since the midterm. For example, one of my goals was to become more comfortable using the native commands and administration tools of both CentOS and Ubuntu. I also wanted to improve my Bash scripting, troubleshooting, and technical documentation skills.
+
+I am the type of person who believes that we need to keep moving forward and learning something new every day. This course gave me the opportunity to do exactly that.
+
+Finally, I would like to thank my professor for everything I learned throughout this amazing course.
 
 ---
 
