@@ -119,7 +119,15 @@ Fall Term 2026
 
 ## 06 / FINAL PORTFOLIO PRESENTATION
 
-<!-- Add the final presentation link after completion. -->
+This section presents my final portfolio, technical accomplishments, academic progress, and professional development throughout the Fall 2026 CIS-245 Linux Administration course.
+
+| Deliverable | Description | Status |
+| :--- | :--- | :--- |
+| [Final Portfolio (Word)](./10-final-presentation/CIS245_Ruddy_Tavarez_Final_Portfolio_Updated.docx) | Official final portfolio and coursework documentation | Completed |
+| [Final Presentation (PowerPoint)](./10-final-presentation/My_CIS245_Final_Portfolio_Presentation%20-%20v2.pptx) | Supporting slides for my final video presentation | Completed |
+| Final Video Presentation | Recorded presentation of my portfolio and final reflections | In Progress |
+
+### [Explore My Final Portfolio Presentation →](./10-final-presentation/README.md)
 
 ---
 
