@@ -200,6 +200,6 @@ Thank you for everything I learned throughout this amazing course.
 
 BEYOND THE INTERFACE. WITHIN THE SYSTEM.
 
-`BIOJACER // EOF · SYSTEM OPERATIONAL`
+`Find me GitHub: @biojacer`
 
 </div>
