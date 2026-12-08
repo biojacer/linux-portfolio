@@ -5,8 +5,6 @@
 
 ### LINUX ADMINISTRATION | FINAL PORTFOLIO
 
-**RUDDY TAVAREZ**
-
 CIS-245 — Linux Administration  
 Fall Term 2026
 
@@ -137,6 +135,6 @@ Fall Term 2026
 
 BEYOND THE INTERFACE. WITHIN THE SYSTEM.
 
-`BIOJACER // EOF · SYSTEM OPERATIONAL`
+`Find Me GitHub: @biojacer`
 
 </div>
