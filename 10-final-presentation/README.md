@@ -134,7 +134,7 @@ I can confidently say that I made significant progress since the midterm. For ex
 
 I am the type of person who believes that we need to keep moving forward and learning something new every day. This course gave me the opportunity to do exactly that.
 
-Finally, I would like to thank my professor for everything I learned throughout this amazing course.
+Finally, I would like to thank my professor *Adrianna Holden-Gouveia* for everything I learned throughout this amazing course.
 
 ---
 
