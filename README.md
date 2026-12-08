@@ -125,7 +125,7 @@ This section presents my final portfolio, technical accomplishments, academic pr
 | :--- | :--- | :--- |
 | [Final Portfolio (Word)](./10-final-presentation/CIS245_Ruddy_Tavarez_Final_Portfolio_Updated.docx) | Official final portfolio and coursework documentation | Completed |
 | [Final Presentation (PowerPoint)](./10-final-presentation/My_CIS245_Final_Portfolio_Presentation%20-%20v2.pptx) | Supporting slides for my final video presentation | Completed |
-| Final Video Presentation | Recorded presentation of my portfolio and final reflections | In Progress |
+| Final Video Presentation | Recorded presentation of my portfolio and final reflections, submitted directly through Brightspace on December 8, 2026 | Completed |
 
 ### [Explore My Final Portfolio Presentation →](./10-final-presentation/README.md)
 
