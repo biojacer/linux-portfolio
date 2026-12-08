@@ -133,7 +133,24 @@ This section presents my final portfolio, technical accomplishments, academic pr
 
 ## 07 / PROFESSIONAL GROWTH
 
-<!-- Add your personal accomplishments and reflections here. -->
+Throughout the Fall 2026 semester, I strengthened my technical skills and became more confident working with Linux environments.
+
+### Technical and Professional Development
+
+- Linux system administration and infrastructure management.
+- Network troubleshooting and traffic analysis.
+- Server security, firewall configuration, and DDoS protection.
+- Bash scripting and infrastructure automation.
+- System recovery and technical problem-solving.
+- Technical documentation and GitHub portfolio development.
+
+### Continuous Learning
+
+My goal is to continue expanding my knowledge of Linux administration, cybersecurity, network engineering, and infrastructure automation.
+
+I believe that professional growth requires continuous learning, practical experience, and the willingness to face new technical challenges.
+
+[Explore My Final Reflections and Professional Development](./10-final-presentation/README.md)
 
 ---
 
