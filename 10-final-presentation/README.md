@@ -90,7 +90,19 @@ My final portfolio includes coursework documentation, technical command examples
 
 ## 05 / FINAL VIDEO PRESENTATION
 
-<!-- Add the final recorded presentation link when available and approved for public sharing. -->
+My final video presentation was completed and submitted directly through Brightspace on December 8, 2026, as part of the CIS-245 Final Portfolio Presentation assignment.
+
+The presentation covers my technical accomplishments, hands-on Linux administration experience, academic progress, and final reflections throughout the semester.
+
+| Submission Details | Information |
+| :--- | :--- |
+| Platform | Brightspace |
+| Assignment | Final Portfolio Presentation |
+| Submission Date | December 8, 2026 |
+| Video Status | Completed and Submitted |
+| Supporting Materials | PowerPoint Presentation (V2) |
+
+The video is available through the official course discussion in Brightspace.
 
 ---
 
